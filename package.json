@@ -1,0 +1,14 @@
+{
+  "name": "youspeak-app",
+  "version": "0.1.0",
+  "description": "The internet, rewritten in natural language and meaning. Not URLs — words.",
+  "type": "module",
+  "scripts": {
+    "dev": "node src/server.mjs",
+    "build": "node src/build.mjs",
+    "start": "node src/server.mjs --prod"
+  },
+  "dependencies": {},
+  "keywords": ["youspeak", "natural-language", "meaning", "browser", "internet"],
+  "license": "MIT"
+}

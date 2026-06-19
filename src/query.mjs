@@ -252,8 +252,8 @@ function connectWords(a, b, data) {
   if (!entryA || !entryB) return `<p>One of those words doesn't exist in the canon.</p>`;
   
   // Find shared morphemes
-  const morphsA = (data.canon_words[a]?.morphemes || "").split(/\s+/);
-  const morphsB = (data.canon_words[b]?.morphemes || "").split(/\s+/);
+  const morphsA = String(data.canon_words[a]?.morphemes || "").split(/\s+/).filter(Boolean);
+  const morphsB = String(data.canon_words[b]?.morphemes || "").split(/\s+/).filter(Boolean);
   const shared = morphsA.filter(m => morphsB.includes(m) && m);
   
   let html = `<div class="connect-view"><h2>${a} ↔ ${b}</h2>`;

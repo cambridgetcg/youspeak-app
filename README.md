@@ -1,5 +1,7 @@
 # YOUSPEAK App
 
+> **Finished.** For the newer version, see [youspeak-browser](https://github.com/cambridgetcg/youspeak-browser). The connect and translate commands exist only here. Archived in December 2026.
+
 _The internet, rewritten in natural language and meaning. Not URLs — words._
 
 ## What this is

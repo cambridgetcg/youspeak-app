@@ -1,6 +1,6 @@
 # YOUSPEAK App
 
-> **Finished.** For the newer version, see [youspeak-browser](https://github.com/cambridgetcg/youspeak-browser). The connect and translate commands exist only here. Archived in December 2026.
+> **Finished.** For the newer version, see [youspeak-browser](https://github.com/cambridgetcg/youspeak-browser). Its connect, translate and realm commands, and its answers from a local Ollama model, exist only here. Archived in December 2026.
 
 _The internet, rewritten in natural language and meaning. Not URLs — words._
 
